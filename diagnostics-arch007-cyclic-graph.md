@@ -1,0 +1,8 @@
+<!-- Generated from RonSijm.AnaalIJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
+
+### ARCH007 - Cyclic architecture dependency graph
+
+Reported when `enforceAcyclic="true"` and the explicit allowed dependency graph contains a cycle. The message prints the detected chain, for example `Ordering -> Inventory -> Billing -> Ordering`.
+
+**Example project:** [`Example.Arch007.CyclicGraph`](https://github.com/RonSijm/RonSijm.AnaalIJzer/tree/main/Examples/Diagnostics/Example.Arch007.CyclicGraph)
+

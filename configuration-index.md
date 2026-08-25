@@ -1,0 +1,31 @@
+<!-- Generated from RonSijm.AnaalIJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
+
+## Configuration reference
+
+The XML root element is `<ArchitecturalLevels>`. It supports the child elements and attributes documented in the feature pages below.
+
+| Feature | Doc file |
+|---|---|
+| Include files | `include.md` |
+| Layers and matchers | `layers.md` |
+| Allowed dependencies | `allowed-dependency.md` |
+| Blocked dependencies | `blocked-dependency.md` |
+| Allowed type policies | `allowed-type-policy.md` |
+| Forbidden type policies | `forbidden-type-policy.md` |
+| Matcher exceptions | `exceptions.md` |
+| Exception review policy | `exception-policy.md` |
+| Name rules | `name-rules.md` |
+| Visibility policies | `visibility-policies.md` |
+| Inheritance policies | `inheritance-policies.md` |
+| Contract purity | `contract-policies.md` |
+| Project architecture | `project-architecture.md` |
+| API surface policies | `api-surface.md` |
+| Transitive API exposure | `transitive-api-exposure.md` |
+| Boundary entry points | `boundary-entry-points.md` |
+| Source locations | `source-locations.md` |
+| Observed dependency cycles | `enforce-observed-acyclic.md` |
+| Required recognized dependency sites | `require-recognized-dependencies.md` |
+| Report output settings | `report-attributes.md` |
+| Documentation output settings | `documentation-attributes.md` |
+| Descriptions | `description-attributes.md` |
+

@@ -1,0 +1,30 @@
+<!-- Generated from RonSijm.AnaalIJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
+
+### `description` attributes
+
+Every XML element that participates in the ruleset can carry a `description` attribute: `<ArchitecturalLevels>`, `<Include>`, `<Layer>`, `<Class>`, `<Namespace>`, `<Assembly>`, `<Allowed>`, `<Forbidden>`, `<Exceptions>`, `<Fix>`, `<AllowedDependency>`, `<BlockedDependency>`, `<NameRules>`, `<RequireMatchingNames>`, `<RequireDeclarationNameMatchesType>`, `<VisibilityPolicy>`, `<InheritancePolicy>`, `<ApiSurface>`, `<AllowedLayer>`, `<BlockedLayer>`, `<Type>`, `<Name>`, `<Source>`, `<Target>` and `<Allow>`. Descriptions do not affect diagnostics. They exist so generated documentation can explain why a rule exists while preserving the same order as the XML.
+
+```xml
+<Layer name="QuerySurface"
+       description="Repository-owned fluent query builders that must be projected before leaving repository-owned code.">
+  <Class endsWith="Query"
+         description="Query objects are transient access points, not application dependencies." />
+</Layer>
+
+<AllowedDependency from="Persistence" to="QuerySurface"
+                   allowedSites="MethodReturn, New"
+                   description="Repositories may create and return query surfaces as fluent access points." />
+```
+
+**Example project:** [`Example.DocumentationDemo`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Documentation/Example.DocumentationDemo/README.md)
+
+<details>
+<summary>Dependency graph</summary>
+
+<img src="../../Examples/Documentation/Example.DocumentationDemo/Example.DocumentationDemo-Graph.png" alt="Example.DocumentationDemo dependency graph">
+
+</details>
+
+
+---
+

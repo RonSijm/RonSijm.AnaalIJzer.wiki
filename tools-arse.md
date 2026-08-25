@@ -103,7 +103,7 @@ The first invocation treats `Presentation --> Application` as the dominant conve
 
 The two outlier endpoint names are illustrative; Arse writes the actual fully qualified caller names it found. If **no** edge from a source layer reaches both thresholds, Arse does not guess: it preserves every observed edge from that layer as an ambiguous snapshot.
 
-The executable counterpart is [`ConfigurationGenerator_AppliesDifferentThresholdsToTheSameEvidence`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/src/Tests/RonSijm.AnaalIJzer.Application.Tests/ToolOperations/ApplicationToolTests.cs). Its four theory cases run this same 8/2 setup with the four threshold combinations above and verify the generated edges, ambiguity fallback, and exceptions.
+The executable counterpart is [`ConfigurationGenerator_AppliesDifferentThresholdsToTheSameEvidence`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/src/Tests/RonSijm.AnaalIjzer.Application.Tests/ApplicationOperations/ApplicationOperationsTests.cs). Its four theory cases run this same 8/2 setup with the four threshold combinations above and verify the generated edges, ambiguity fallback, and exceptions.
 
 Generated `<Exceptions>` use the analyzer's existing ratchet semantics: the caller is exempt from that layer matcher, so all of that caller's dependencies are grandfathered. Review these entries before adopting the file. Convention mode identifies statistically dominant structure; it cannot prove architectural intent.
 

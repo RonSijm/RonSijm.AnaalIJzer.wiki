@@ -148,10 +148,10 @@ Several non-analyzer projects still depend on the analyzer project directly or o
 
 Examples:
 
-- [src/Main/RonSijm.AnaalIJzer.Workspace/RonSijm.AnaalIJzer.Workspace.csproj](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/docs/D:/source/RonSijm/RonSijm.AnaalIjzer/src/Main/RonSijm.AnaalIJzer.Workspace/RonSijm.AnaalIJzer.Workspace.csproj)
-- [src/Main/RonSijm.AnaalIJzer.Outputs/RonSijm.AnaalIJzer.Outputs.csproj](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/docs/D:/source/RonSijm/RonSijm.AnaalIjzer/src/Main/RonSijm.AnaalIJzer.Outputs/RonSijm.AnaalIJzer.Outputs.csproj)
-- [src/Main/RonSijm.AnaalIJzer.Application/RonSijm.AnaalIJzer.Application.csproj](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/docs/D:/source/RonSijm/RonSijm.AnaalIjzer/src/Main/RonSijm.AnaalIJzer.Application/RonSijm.AnaalIJzer.Application.csproj)
-- [src/Main/RonSijm.AnaalIJzer.EditorRuntime/RonSijm.AnaalIJzer.EditorRuntime.csproj](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/docs/D:/source/RonSijm/RonSijm.AnaalIjzer/src/Main/RonSijm.AnaalIJzer.EditorRuntime/RonSijm.AnaalIJzer.EditorRuntime.csproj)
+- [src/Main/RonSijm.AnaalIJzer.Workspace/RonSijm.AnaalIJzer.Workspace.csproj](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/src/Main/RonSijm.AnaalIJzer.Workspace/RonSijm.AnaalIJzer.Workspace.csproj)
+- [src/Main/RonSijm.AnaalIJzer.Outputs/RonSijm.AnaalIJzer.Outputs.csproj](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/src/Main/RonSijm.AnaalIJzer.Outputs/RonSijm.AnaalIJzer.Outputs.csproj)
+- [src/Main/RonSijm.AnaalIJzer.Application/RonSijm.AnaalIJzer.Application.csproj](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/src/Main/RonSijm.AnaalIJzer.Application/RonSijm.AnaalIJzer.Application.csproj)
+- [src/Main/RonSijm.AnaalIJzer.EditorRuntime/RonSijm.AnaalIJzer.EditorRuntime.csproj](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/src/Main/RonSijm.AnaalIJzer.EditorRuntime/RonSijm.AnaalIJzer.EditorRuntime.csproj)
 
 ### Why this is a problem
 
@@ -281,7 +281,7 @@ Diagnostics should be outputs of these families, not the main organizing idea.
 
 ## 5. The Visual Studio architecture is still more clever than it should need to be
 
-[src/Main/RonSijm.AnaalIJzer.EditorRuntime/RonSijm.AnaalIJzer.EditorRuntime.csproj](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/docs/D:/source/RonSijm/RonSijm.AnaalIjzer/src/Main/RonSijm.AnaalIJzer.EditorRuntime/RonSijm.AnaalIJzer.EditorRuntime.csproj) is the shared editor/runtime layer now being separated from the VSIX shell.
+[src/Main/RonSijm.AnaalIJzer.EditorRuntime/RonSijm.AnaalIJzer.EditorRuntime.csproj](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/src/Main/RonSijm.AnaalIJzer.EditorRuntime/RonSijm.AnaalIJzer.EditorRuntime.csproj) is the shared editor/runtime layer now being separated from the VSIX shell.
 
 That is understandable, but it is also a sign that the host architecture is not yet clean enough.
 
@@ -309,7 +309,7 @@ In other words: split shared editor intelligence from analyzer intelligence more
 
 ## 6. Graph rendering and graph editing are still too close together
 
-[src/Main/RonSijm.AnaalIJzer.Graphing.Wpf/RonSijm.AnaalIJzer.Graphing.Wpf.csproj](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/docs/D:/source/RonSijm/RonSijm.AnaalIjzer/src/Main/RonSijm.AnaalIJzer.Graphing.Wpf/RonSijm.AnaalIJzer.Graphing.Wpf.csproj) currently references:
+[src/Main/RonSijm.AnaalIJzer.Graphing.Wpf/RonSijm.AnaalIJzer.Graphing.Wpf.csproj](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/src/Main/RonSijm.AnaalIJzer.Graphing.Wpf/RonSijm.AnaalIJzer.Graphing.Wpf.csproj) currently references:
 
 - `ConfigurationEditing`
 - `GraphModel`
@@ -347,7 +347,7 @@ That way the WPF layer becomes a renderer and interaction shell, not part render
 
 ## 7. Tooling is acting like an application layer, but it is not named or structured that way
 
-[src/Main/RonSijm.AnaalIJzer.Application/RonSijm.AnaalIJzer.Application.csproj](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/docs/D:/source/RonSijm/RonSijm.AnaalIjzer/src/Main/RonSijm.AnaalIJzer.Application/RonSijm.AnaalIJzer.Application.csproj) is effectively the shared orchestration layer for:
+[src/Main/RonSijm.AnaalIJzer.Application/RonSijm.AnaalIJzer.Application.csproj](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/src/Main/RonSijm.AnaalIJzer.Application/RonSijm.AnaalIJzer.Application.csproj) is effectively the shared orchestration layer for:
 
 - workspace analysis;
 - outputs;
@@ -375,8 +375,8 @@ The current name makes it sound optional or host-specific, even though it is rea
 The repo now has many focused test projects, which is great.
 
 But it still has a few test identities that read as historical rather than architectural, plus the shared
-[src/Tests/RonSijm.AnaalIJzer.Testing](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/docs/D:/source/RonSijm/RonSijm.AnaalIjzer/src/Tests/RonSijm.AnaalIJzer.Testing)
-support project.
+[`Analyzer.Tests/Testing`](https://github.com/RonSijm/RonSijm.AnaalIJzer/tree/main/src/Tests/RonSijm.AnaalIJzer.Analyzer.Tests/Testing)
+test helper area.
 
 ### Ground-up correction
 

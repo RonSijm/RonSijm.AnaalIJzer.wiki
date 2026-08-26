@@ -12,13 +12,12 @@ An **A**nalyzer for **N**-dimensional **A**dvanced **A**rchitectural **L**ayerin
 
 A Roslyn analyzer that enforces architectural layering rules in your codebase. You define named layers and explicit allowed dependency edges in an XML file, and the analyzer ensures each type only depends on types in permitted layers - catching illegal dependencies at compile time.
 
-## Documentation Legend
+## Readme Meta
 
-This README is composed from the standalone notes in [`docs/`](Home). The generated README is useful for reading the project end-to-end, while the smaller source notes are easier to edit, review, and link to directly.
+This README is composed from the standalone notes in [`docs/`](Home). The generated README is generated as one full document - also because to embed this in the NuGet package and the Visual Studio landing page.
 
-The compose order is defined in [`docs/_readme-order.txt`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/docs/_readme-order.txt). After changing the source notes, run [`docs/build-readme.ps1`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/docs/build-readme.ps1) to regenerate this file.
-
-On pushes to `main`, [`.github/workflows/publish-wiki.yml`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/.github/workflows/publish-wiki.yml) exports the same source notes to the GitHub wiki. For that workflow to publish successfully, the repository wiki must be enabled, the first wiki page must exist already, and the repository needs a `WIKI_PUSH_TOKEN` secret with wiki write access.
+The compose order is defined in [`docs/_readme-order.txt`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/docs/_readme-order.txt). After changing the individual notes, run [`docs/build-readme.ps1`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/docs/build-readme.ps1) to regenerate this readme.
+## Legend
 
 | Standalone note | Use it for |
 |---|---|

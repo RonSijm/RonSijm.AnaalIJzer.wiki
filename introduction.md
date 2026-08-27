@@ -113,7 +113,7 @@ flowchart LR
 
 The integration points are:
 
-1. [`ArchitecturalLevelAnalyzer`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/src/Main/RonSijm.AnaalIJzer/ArchitecturalLevelAnalyzer.cs) is marked with `[DiagnosticAnalyzer(LanguageNames.CSharp)]`, which makes it discoverable as a C# analyzer.
+1. [`ArchitecturalLevelAnalyzer`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/src/Main/RonSijm.AnaalIJzer/RonSijm.AnaalIJzer.Engine/ArchitecturalLevelAnalyzer.cs) is marked with `[DiagnosticAnalyzer(LanguageNames.CSharp)]`, which makes it discoverable as a C# analyzer.
 2. For each compilation snapshot, its `CompilationStartAction` reads `Architecture.anl` from Roslyn's `AdditionalFiles`, or reads inline `AssemblyMetadata("AnaalIJzerSettings", ...)`. The parsed configuration is then reused by every callback registered for that compilation.
 3. It registers `SyntaxNodeAction` callbacks only for syntax that can introduce an architectural dependency: type and constructor declarations, methods, fields, properties, locals, object creation, invocations, attributes, inheritance, and static member access. Generated code is ignored, and callbacks may run concurrently.
 4. [`LayerDependencyAnalyzer`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/src/Main/RonSijm.AnaalIJzer/Analysis/BoundaryRules/LayerDependencies/LayerDependencyAnalyzer.cs) uses the callback's `SemanticModel` to resolve syntax to real Roslyn symbols such as `ITypeSymbol`. This is why aliases, inferred local types, generic type arguments, implemented interfaces, and referenced types can be evaluated by their actual type identity instead of by source text alone.

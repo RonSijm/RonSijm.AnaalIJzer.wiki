@@ -42,19 +42,33 @@ Layer indicators are controlled from Visual Studio 2026 Settings under `AnaalIJz
 | Highlight code in layer | On | Shows a region-like block highlight around a layered type declaration. |
 | Tint layer declaration text | Off | Applies the older line-background tint to a layered type declaration. |
 
+Start in this settings page when you want to decide how much architectural context belongs in the editor. The controls separate fast scanning aids, such as glyphs and badges, from richer information that only appears when you hover or open CodeLens.
+
 ![AnaalIJzer editor settings](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Assets/VisualStudio/editor-settings.png)
+
+**Layer badge.** A badge gives a type its configured architectural role directly beside its declaration. It is the quickest way to answer “where does this type belong?” without leaving the file.
 
 ![Layer badge](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Assets/VisualStudio/layer-badge.png)
 
+**Layer metadata above a declaration.** The CodeLens-style summary exposes the layer's immediate relationship to the rest of the graph before you open a hover card. It is useful when reading an unfamiliar file top to bottom.
+
 ![Layer metadata above a declaration](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Assets/VisualStudio/layer-codelens.png)
+
+**Not in layer.** This neutral badge is deliberately opt-in: it helps distinguish a type that has not been classified from a type that simply has no dependency violation.
 
 ![Not in layer badge](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Assets/VisualStudio/not-in-layer-badge.png)
 
+**Gutter glyph.** The glyph keeps layer information visible while the declaration itself is off to the side or collapsed, making the editor margin useful for quick file-level scanning.
+
 ![Layer gutter glyph](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Assets/VisualStudio/layer-gutter-glyph.png)
+
+**Block highlight.** Highlighting frames the complete declaration rather than only tinting a line. That makes the boundary of the type easy to follow in a dense file.
 
 ![Layer block highlight](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Assets/VisualStudio/layer-block-highlight.png)
 
 Hovering a layered type or dependency site also shows native Visual Studio QuickInfo. Layer QuickInfo shows the canonical path, ancestry, palette slot, description when configured, which layers may call the current layer, and which layers the current layer may call.
+
+The hover complements the lightweight badge: it answers the next architectural question, “what is this layer connected to?”, including a compact call chain when the relationship is linear.
 
 ![Layer CodeLens and QuickInfo](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Assets/VisualStudio/layer-badge-hover-info.png)
 
@@ -84,15 +98,19 @@ The labels do not create or suppress diagnostics. They make the syntactic locati
 
 For a clean demonstration of every site in one editor tab, open [`Example.VisualStudioSiteDiagnostics`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Documentation/Example.VisualStudioSiteDiagnostics/README.md). It deliberately has no analyzer violations, so the layer and site labels remain easy to inspect.
 
-The constructor is the smallest useful site example: its Site Diagnostics label identifies the dependency location without changing the analyzer's build result.
+**A focused site explanation.** The constructor is the smallest useful example. Its label identifies where the dependency is being introduced, while the analyzer's red squiggle remains responsible for saying whether that use is legal.
 
 ![Constructor Site Diagnostics](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Assets/VisualStudio/site-diagnostics-constructor.png)
+
+**A whole-file view.** The all-sites showcase makes it easier to see the difference between a type's layer and the code location that references it. Open the example, enable the relevant group of controls, and use the labelled lines to learn each site shape in context.
 
 ![All Layer Information sites](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Assets/VisualStudio/site-layer-information-all-sites.png)
 
 ### Dependency graphs
 
 Use `Extensions > IJzer > Show Dependency Graphs` or command search to open a dockable dependency-graph sidebar. The sidebar groups concrete layer rules into connected graphs and shows wildcard/global rules separately. The graph is the same reusable WPF editor hosted by the standalone graph editor. It supports layer grouping, user-controlled layout, connector-based dependency creation, right-click editing, nested-boundary visualization, and PNG export.
+
+**Start with the configured structure.** With code evidence off, the graph stays focused on the intended architecture: the named layers and the allowed paths between them. This is the clearest mode for discussing or editing the rules themselves.
 
 ![Dependency graph without code evidence](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Assets/VisualStudio/graph-no-code.png)
 
@@ -101,6 +119,8 @@ Use `Extensions > IJzer > Show Dependency Graphs` or command search to open a do
 | Graph focus mode | Highlight current | Chooses `Show all graphs`, `Highlight current graph`, or `Filter to current graph` for the active editor. |
 | Open .anl files in diagram editor | On | Opens or selects an `.anl` settings file in the graph editor automatically. |
 | Include code evidence | Off | Includes matching project types and observed violations in graph snapshots. |
+
+**Add evidence when investigating a real project.** Enabling code evidence adds matching-type counts and observed violations to the same graph. The dashed red connection in this capture turns an abstract rule into a concrete place to investigate.
 
 ![Dependency graph with code evidence](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Assets/VisualStudio/graph-with-code.png)
 

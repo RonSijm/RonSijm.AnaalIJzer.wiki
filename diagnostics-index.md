@@ -27,7 +27,7 @@ The analyzer ships with twenty diagnostic IDs. The three dependency-direction ru
 | ARCH019 | Declared base type or implemented interfaces violate a layer inheritance policy |
 | ARCH020 | A direct returned expression violates a layer return-value policy |
 
-The example projects referenced inline below are self-contained and deliberately broken so Visual Studio, Rider and `dotnet build` show the corresponding `ARCH00X` error.
+The example projects referenced inline below are self-contained and deliberately broken so Visual Studio, Rider and `dotnet build` show the corresponding `ARCH00X` error. They fail on purpose; the repository is not having a bad day.
 
 ![Examples in Visual Studio](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Assets/Examples-VS-Result.png)
 

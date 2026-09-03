@@ -67,5 +67,8 @@
 - [no-config-source](no-config-source)
 - [getting-started-help](getting-started-help)
 - [design-generated-files](design-generated-files)
+- [AnaalIjzer Limitation Remediation Roadmap](anaalijzer-limitations-roadmap)
+- [AnaalIjzer Limitation Verification](anaalijzer-limitations-verification)
 - [Ground-Up Architecture Review](architecture-review)
+- [Example Catalog Review](plans-example-catalog-review)
 - [Visual Studio Companion Manual Acceptance](visual-studio-companion-manual-acceptance)

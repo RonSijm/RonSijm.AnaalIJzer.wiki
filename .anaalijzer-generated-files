@@ -1,4 +1,6 @@
 _Sidebar.md
+anaalijzer-limitations-roadmap.md
+anaalijzer-limitations-verification.md
 architecture-documentation.md
 architecture-health.md
 architecture-review.md
@@ -60,6 +62,7 @@ getting-started-help.md
 Home.md
 introduction.md
 no-config-source.md
+plans-example-catalog-review.md
 q-and-a.md
 setup.md
 suppressing-violations.md

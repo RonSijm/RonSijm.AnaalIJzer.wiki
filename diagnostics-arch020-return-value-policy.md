@@ -31,7 +31,7 @@ Typical fixes:
 - move the method outside the layer only when that layer policy does not apply to it;
 - narrow the policy only when that direct return is intentionally allowed.
 
-There is no automatic code fix. The policy tells AnaalIJzer what must not escape the method; it cannot know which domain-specific value, result type, fallback, or exception behavior is correct.
+There is no automatic code fix. The policy tells AnaalIJzer what must not escape the method; it cannot know which domain-specific value, result type, fallback, or exception behavior is correct. The analyzer recognises a sentinel; it has no opinion about what your domain should say instead.
 
 **Focused examples:** [`Example.Arch020.ExplicitNullReturn`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Diagnostics/Example.Arch020.ExplicitNullReturn/README.md), [`Example.Arch020.AnnotatedInvocationReturn`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Diagnostics/Example.Arch020.AnnotatedInvocationReturn/README.md), and [`Example.Arch020.ConfiguredLiteralReturns`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Diagnostics/Example.Arch020.ConfiguredLiteralReturns/README.md).
 

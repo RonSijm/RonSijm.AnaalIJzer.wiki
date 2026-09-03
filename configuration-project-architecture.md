@@ -10,6 +10,8 @@ Use it when the problem is at project level rather than type level:
 - a project reference is architecturally wrong even if no code uses it yet;
 - solution topology matters separately from type dependency rules.
 
+Project references also have a habit of outliving their reason: the code that needed them is deleted, the reference stays, and two years later somebody treats it as intended design.
+
 ### Example
 
 ```xml
@@ -91,7 +93,7 @@ If either side is unrecognized, `ARCH010` reports that directly.
 
 Roslyn does not reliably expose project-reference provenance by itself.
 
-The analyzer package therefore ships a `buildTransitive` target that writes a small project-reference manifest and adds it as an analyzer `AdditionalFile`.
+The analyzer package therefore ships a `buildTransitive` target that writes a small project-reference manifest and adds it as an analyzer `AdditionalFile`. Less elegant than asking the compiler, and it has the distinct advantage of working.
 
 Arse and solution inspection do not need that generated manifest because they can inspect `MSBuildWorkspace` project references directly.
 

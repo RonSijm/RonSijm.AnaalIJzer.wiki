@@ -28,7 +28,7 @@ Typical fixes:
 
 The IDE can add an exact `<Source exactName="..."/>` matcher for the reported file path to the owning layer's `<SourceLocations>` block. For inline metadata config, the assembly attribute is rewritten in place.
 
-Important: folders do not classify layers by themselves. `ARCH015` only runs after the type has already been matched into a layer by the normal layer matchers.
+Important: folders do not classify layers by themselves. `ARCH015` only runs after the type has already been matched into a layer by the normal layer matchers. A folder tree is a claim about ownership; this rule is what checks whether the claim is still true.
 
 See [`Example.SourceLocations`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Features/Example.SourceLocations/README.md) for a small build-verified sample.
 

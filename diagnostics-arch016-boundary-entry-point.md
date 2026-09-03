@@ -25,5 +25,7 @@ Important precedence rule:
 - if the dependency is already illegal for the usual reasons, you still get `ARCH001`, `ARCH003`, `ARCH004`, or `ARCH005`;
 - `ARCH016` only appears when the dependency graph allowed the dependency first.
 
+In restaurant terms: you are welcome in the building, just not through the kitchen window.
+
 See [`Example.Arch016.BoundaryEntryPoints`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Diagnostics/Example.Arch016.BoundaryEntryPoints/README.md).
 

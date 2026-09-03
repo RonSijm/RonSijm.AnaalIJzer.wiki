@@ -44,5 +44,5 @@ Because `ARCH010` is reported at compilation end, whether that action appears as
 - `ARCH004`: wrong-direction type dependency in code
 - `ARCH005`: same-layer type dependency in code
 
-`ARCH010` can fire even when no source file currently uses the referenced project.
+`ARCH010` can fire even when no source file currently uses the referenced project. That is intentional: an unused reference is a standing invitation, and someone eventually accepts it.
 

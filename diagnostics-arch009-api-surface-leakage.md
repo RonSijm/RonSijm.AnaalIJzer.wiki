@@ -2,7 +2,7 @@
 
 ### ARCH009 - API surface leakage
 
-ARCH009 means an externally visible declaration exposes a type rejected by the owning layer's `<ApiSurface>` policy.
+ARCH009 means an externally visible declaration exposes a type rejected by the owning layer's `<ApiSurface>` policy. It tracks the gap between what your code uses and what your callers can see; callers only ever notice the second one.
 
 ```text
 'CandyOrderingService' (layer Application) exposes 'LollyQueryable'

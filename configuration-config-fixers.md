@@ -24,7 +24,7 @@ The fixers are designed for maintenance work that is repetitive but still determ
 - add one exception entry;
 - add one allow-list or boundary entry-point item.
 
-They are intentionally conservative. They do not try to redesign the architecture for you.
+They are intentionally conservative. They do not try to redesign the architecture for you. A light bulb that restructures your boundaries on your behalf would be memorable in all the wrong ways.
 When there is more than one plausible architecture edit, they should present named choices and let you pick one.
 
 ### Where they work
@@ -111,5 +111,5 @@ Sometimes the right fix is still a code change, not a config change:
 - extracting an interface or projection to the right layer;
 - deleting a bad dependency instead of allowing it.
 
-AnaalIJzer should help with both kinds of repair, but it should not use a config escape hatch when the code is simply wrong.
+AnaalIJzer should help with both kinds of repair, but it should not use a config escape hatch when the code is simply wrong. A rule relaxed to make one build green tends to be quoted six months later as deliberate design.
 

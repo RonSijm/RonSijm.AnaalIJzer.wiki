@@ -74,7 +74,7 @@ Imagine a restaurant with four roles:
 - A **Chef** may use the **Pantry**
 - Peers in the same role should not command each other unless that role explicitly allows it
 
-Without tooling, these rules live only in code-review comments and tribal knowledge. This analyzer turns them into compile errors.
+Without tooling, these rules live only in code-review comments and tribal knowledge. Tribal knowledge has a habit of accepting an offer elsewhere and leaving with all of the reasoning and none of the documentation. This analyzer turns them into compile errors.
 
 How this is usually solved without this project is by creating a separate unit or integration test project to verify these concerns. This analyzer removes that need entirely - violations are reported inline as you type.
 

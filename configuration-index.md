@@ -2,7 +2,7 @@
 
 ## Configuration reference
 
-The XML root element is `<ArchitecturalLevels>`. It supports the child elements and attributes documented in the feature pages below.
+The XML root element is `<ArchitecturalLevels>`. It supports the child elements and attributes documented in the feature pages below. Everything here is optional: a file that declares layers and a handful of allowed dependencies is already a complete and useful configuration, and most repositories never need the rest.
 
 | Feature | Doc file |
 |---|---|

@@ -218,8 +218,8 @@ This does not remove the value of a release verification test. A CI job should p
 
 The repository contains two schemas:
 
-- `AnaalIjzer.xsd` at the repository root: 31,050 bytes;
-- `src/Main/RonSijm.AnaalIJzer/Scheme/AnaalIjzer.xsd`: 56,151 bytes.
+- `AnaalIJzer.xsd` at the repository root: 31,050 bytes;
+- `src/Main/RonSijm.AnaalIJzer/Scheme/AnaalIJzer.xsd`: 56,151 bytes.
 
 The larger project schema is the authoritative current schema and contains many newer configuration elements and attributes missing from the root copy. The root schema is therefore stale and should either be generated from the authoritative file or removed as an independently maintained copy.
 

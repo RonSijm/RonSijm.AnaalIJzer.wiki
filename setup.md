@@ -53,7 +53,7 @@ Add a file called `Architecture.anl` to the **root of the project you want to an
 
 The custom `.anl` extension gives the settings file an architectural identity instead of making it look like unrelated application data - a generic `Architecture.xml` tends to get filed under "legacy config of uncertain ownership" and removed during a tidy-up sprint. It also gives tools a stable file type to recognize and associate: Arse and the standalone graph editor can be registered as `.anl` handlers, while the Visual Studio companion can recognize an `.anl` file and open it in its dependency-graph editor.
 
-Add an XSD schema hint when you want XML-aware editors to validate element and attribute names while you edit. The schema is [AnaalIjzer.xsd](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/src/Main/RonSijm.AnaalIJzer/Scheme/AnaalIjzer.xsd); generated configurations can place a copy beside `Architecture.anl`:
+Add an XSD schema hint when you want XML-aware editors to validate element and attribute names while you edit. The schema is [AnaalIJzer.xsd](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/src/Main/RonSijm.AnaalIJzer/Scheme/AnaalIJzer.xsd); generated configurations can place a copy beside `Architecture.anl`:
 
 ```xml
 <ArchitecturalLevels xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"

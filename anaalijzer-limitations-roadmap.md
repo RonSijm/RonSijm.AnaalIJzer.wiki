@@ -46,8 +46,8 @@ Phases 0 through 4 are the recommended first product milestone. Phases 5 through
 
 ### Goals
 
-- Make `src/Main/RonSijm.AnaalIJzer/Scheme/AnaalIjzer.xsd` the single authoritative schema source.
-- Prevent the repository-root `AnaalIjzer.xsd` from silently drifting.
+- Make `src/Main/RonSijm.AnaalIJzer/Scheme/AnaalIJzer.xsd` the single authoritative schema source.
+- Prevent the repository-root `AnaalIJzer.xsd` from silently drifting.
 - Verify that the packed `0.3.x` analyzer behaves as a consumer sees it.
 
 ### Implementation Steps

@@ -32,3 +32,8 @@ Important behavior:
 
 See [`Example.Arch018.ObservedCycle`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Diagnostics/Example.Arch018.ObservedCycle/README.md).
 
+### Real-world uses
+
+- Reveal that an Order module calls Notifications and Notifications now calls Order back, even though both directions were once allowed separately.
+- Find a solution-wide cycle introduced by cross-project source dependencies before it turns into a deployment or testing knot.
+

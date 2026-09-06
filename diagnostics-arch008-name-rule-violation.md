@@ -19,7 +19,7 @@ Declaration/type example:
 'doctor.id', declaration name 'patientId' normalizes to 'patient.id'
 ```
 
-**Examples:** [`Example.NameRules`](https://github.com/RonSijm/RonSijm.AnaalIJzer/tree/main/Examples/Features/Example.NameRules), [`Example.DeclarationNameMatchesType`](https://github.com/RonSijm/RonSijm.AnaalIJzer/tree/main/Examples/Features/Example.DeclarationNameMatchesType), and [`Example.HonestTypeEndpointNames`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Scenarios/Example.HonestTypeEndpointNames/README.md).
+**Examples:** [`Example.NameRules`](https://github.com/RonSijm/RonSijm.AnaalIJzer/tree/main/Examples/Features/Example.NameRules), [`Example.NameRuleLanguageForms`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Features/Example.NameRuleLanguageForms/README.md), [`Example.NameRuleIntraProceduralTracking`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Features/Example.NameRuleIntraProceduralTracking/README.md), [`Example.DeclarationNameMatchesType`](https://github.com/RonSijm/RonSijm.AnaalIJzer/tree/main/Examples/Features/Example.DeclarationNameMatchesType), and [`Example.HonestTypeEndpointNames`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Scenarios/Example.HonestTypeEndpointNames/README.md).
 
 Typical fixes:
 
@@ -27,4 +27,9 @@ Typical fixes:
 - Rename the local, parameter, field, or property when the code is correct but the name is misleading.
 - Add a narrow `<Allow>` mapping when the translation is intentional.
 - Scope that mapping with `allowedSites` or `blockedSites` when it should only be valid in one kind of code location.
+
+#### Real-world uses
+
+- Catch `DoctorId patientId` on a convention-bound web endpoint before framework model binding connects the right value to the wrong meaning.
+- Detect `customerId` being passed to an `invoiceId` parameter when both values are the same primitive type and the compiler cannot distinguish them.
 

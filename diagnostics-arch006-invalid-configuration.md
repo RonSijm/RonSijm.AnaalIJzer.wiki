@@ -6,3 +6,8 @@ Reported when settings cannot be evaluated reliably: malformed or schema-invalid
 
 **Example project:** [`Example.Arch006.UnknownLayer`](https://github.com/RonSijm/RonSijm.AnaalIJzer/tree/main/Examples/Diagnostics/Example.Arch006.UnknownLayer)
 
+#### Real-world uses
+
+- Fail CI when a layer was renamed but an edge, include, or policy still references the old name.
+- Catch a malformed drop-in `.anl` rule pack before it quietly disables the architectural guard it was meant to add.
+

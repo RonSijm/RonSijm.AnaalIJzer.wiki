@@ -32,3 +32,8 @@ Important: folders do not classify layers by themselves. `ARCH015` only runs aft
 
 See [`Example.SourceLocations`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Features/Example.SourceLocations/README.md) for a small build-verified sample.
 
+### Real-world uses
+
+- Keep EF Core migrations and `IEntityTypeConfiguration<T>` mappings in the persistence folders that own deployment and schema concerns.
+- Detect a feature handler or contract that still matches the right namespace after a file move but now lives under the wrong project or bounded-context folder.
+

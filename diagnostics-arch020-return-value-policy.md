@@ -35,3 +35,8 @@ There is no automatic code fix. The policy tells AnaalIJzer what must not escape
 
 **Focused examples:** [`Example.Arch020.ExplicitNullReturn`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Diagnostics/Example.Arch020.ExplicitNullReturn/README.md), [`Example.Arch020.AnnotatedInvocationReturn`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Diagnostics/Example.Arch020.AnnotatedInvocationReturn/README.md), and [`Example.Arch020.ConfiguredLiteralReturns`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Diagnostics/Example.Arch020.ConfiguredLiteralReturns/README.md).
 
+#### Real-world uses
+
+- Stop a service layer from returning `null`, `string.Empty`, zero, or a known enum sentinel as an undeclared “not found” signal.
+- Require a nullable third-party call to become a domain fallback, `Result`, or other explicit outcome before it escapes a selected boundary.
+

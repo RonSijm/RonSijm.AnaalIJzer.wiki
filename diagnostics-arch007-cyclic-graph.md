@@ -6,3 +6,8 @@ Reported when `enforceAcyclic="true"` and the explicit allowed dependency graph 
 
 **Example project:** [`Example.Arch007.CyclicGraph`](https://github.com/RonSijm/RonSijm.AnaalIJzer/tree/main/Examples/Diagnostics/Example.Arch007.CyclicGraph)
 
+#### Real-world uses
+
+- Reject a proposed set of allowed module edges that would let Ordering, Billing, and Inventory depend on one another in a loop.
+- Keep a configuration review honest when individually reasonable exceptions accidentally create a cyclic architectural policy as a whole.
+

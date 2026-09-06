@@ -27,3 +27,8 @@ Adding an `<AllowedDependency>` is not an ARCH009 fix by itself. That edge permi
 
 **Example project:** [`Example.Arch009.ApiSurfaceLeakage`](https://github.com/RonSijm/RonSijm.AnaalIJzer/tree/main/Examples/Diagnostics/Example.Arch009.ApiSurfaceLeakage)
 
+#### Real-world uses
+
+- Prevent a public application method or endpoint from returning `IQueryable<T>`, leaving callers coupled to a repository-owned query mechanism.
+- Stop a service contract from exposing EF entities, internal transport models, or persistence-only abstractions as part of its public API.
+

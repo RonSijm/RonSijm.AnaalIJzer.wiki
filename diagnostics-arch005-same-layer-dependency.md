@@ -115,3 +115,8 @@ public class DessertChef(IIngredientPantry pantry) { }
 public class PizzaChef(ISauceChef sauceChef) { }
 ```
 
+#### Real-world uses
+
+- Prevent an application layer from becoming a mesh of services that constructor-inject one another instead of extracting a clearer collaboration boundary.
+- Permit only an interface implementation relationship within a contracts-and-implementation layer while continuing to reject peer-to-peer runtime dependencies.
+

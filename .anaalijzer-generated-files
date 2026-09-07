@@ -7,6 +7,7 @@ configuration-allowed-dependency.md
 configuration-allowed-type-policy.md
 configuration-api-surface.md
 configuration-asp-net-core-example-pack.md
+configuration-assembly-attribute-policies.md
 configuration-assembly-reference-policies.md
 configuration-behavioral-operation-policies.md
 configuration-blocked-dependency.md
@@ -26,6 +27,7 @@ configuration-ide-code-fixes.md
 configuration-include.md
 configuration-index.md
 configuration-inheritance-policies.md
+configuration-layer-membership-and-layout.md
 configuration-layers.md
 configuration-mental-model.md
 configuration-name-rules.md
@@ -62,6 +64,7 @@ diagnostics-arch020-return-value-policy.md
 diagnostics-arch021-forbidden-operation-policy.md
 diagnostics-arch022-behavioral-operation-policy.md
 diagnostics-arch023-operation-contract-violation.md
+diagnostics-arch024-assembly-attribute-policy-violation.md
 diagnostics-diagnostic-properties.md
 diagnostics-enforce-acyclic.md
 diagnostics-index.md

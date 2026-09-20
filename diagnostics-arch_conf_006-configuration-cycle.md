@@ -1,10 +1,10 @@
 <!-- Generated from RonSijm.AnaalIJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
 
-### ARCH007 - Cyclic architecture dependency graph
+### ARCH_CONF_006 - Cyclic architecture dependency graph
 
 Reported when `enforceAcyclic="true"` and the explicit allowed dependency graph contains a cycle. The message prints the detected chain, for example `Ordering -> Inventory -> Billing -> Ordering`, so the loop does not have to be reconstructed by hand from three rules written on three different days.
 
-**Example project:** [`Example.Arch007.CyclicGraph`](https://github.com/RonSijm/RonSijm.AnaalIJzer/tree/main/Examples/Diagnostics/Example.Arch007.CyclicGraph)
+**Example project:** [`Example.Arch_CONF_006.CyclicGraph`](https://github.com/RonSijm/RonSijm.AnaalIJzer/tree/main/Examples/Diagnostics/CONF/Example.Arch_CONF_006.CyclicGraph)
 
 #### Real-world uses
 

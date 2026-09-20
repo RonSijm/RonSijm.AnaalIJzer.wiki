@@ -1,8 +1,8 @@
 <!-- Generated from RonSijm.AnaalIJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
 
-## ARCH017 - Architecture exception requires review
+## ARCH_EXC_009 - Architecture exception requires review
 
-`ARCH017` is a warning about the exception itself, not about the original architectural rule.
+`ARCH_EXC_009` is a warning about the exception itself, not about the original architectural rule.
 
 It appears when an exception matcher:
 

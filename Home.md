@@ -20,6 +20,7 @@ This folder intentionally contains current product and tooling documentation onl
 - [Configuration reference](configuration-index)
 - [Diagnostics](diagnostics-index)
 - [Arse TUI](tools-arse)
+- [Anaaltomy statistics](tools-anaaltomy)
 - [WPF graph editor component](components-wpf-graph-editor)
 - [Visual Studio companion extension](components-visual-studio-addon)
 - [Violation report](violation-report)

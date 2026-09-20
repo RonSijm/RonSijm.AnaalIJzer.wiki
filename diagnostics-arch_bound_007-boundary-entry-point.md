@@ -1,8 +1,8 @@
 <!-- Generated from RonSijm.AnaalIJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
 
-## ARCH016 - Boundary entry-point violation
+## ARCH_BOUND_007 - Boundary entry-point violation
 
-`ARCH016` reports when a dependency already passed the normal dependency graph, but still enters a boundary through the wrong child layer or type.
+`ARCH_BOUND_007` reports when a dependency already passed the normal dependency graph, but still enters a boundary through the wrong child layer or type.
 
 Example message:
 
@@ -22,12 +22,12 @@ The IDE can add a missing `<EntryPoint>`, add the current site to an entry point
 
 Important precedence rule:
 
-- if the dependency is already illegal for the usual reasons, you still get `ARCH001`, `ARCH003`, `ARCH004`, or `ARCH005`;
-- `ARCH016` only appears when the dependency graph allowed the dependency first.
+- if the dependency is already illegal for the usual reasons, you still get `ARCH_DEP_001`, `ARCH_TYPE_001`, `ARCH_DEP_004`, or `ARCH_DEP_005`;
+- `ARCH_BOUND_007` only appears when the dependency graph allowed the dependency first.
 
 In restaurant terms: you are welcome in the building, just not through the kitchen window.
 
-See [`Example.Arch016.BoundaryEntryPoints`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Diagnostics/Example.Arch016.BoundaryEntryPoints/README.md).
+See [`Example.Arch_BOUND_007.BoundaryEntryPoints`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Diagnostics/BOUND/Example.Arch_BOUND_007.BoundaryEntryPoints/README.md).
 
 ### Real-world uses
 

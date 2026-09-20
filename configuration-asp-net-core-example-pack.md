@@ -8,10 +8,10 @@ The runnable [`Example.AspNetCore`](https://github.com/RonSijm/RonSijm.AnaalIJze
 
 | Project | Rule demonstrated | Intended finding |
 | --- | --- | --- |
-| [`LayerBoundaries`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Scenarios/Example.AspNetCore/Example.AspNetCore.LayerBoundaries/README.md) | `<Class withAttribute="ApiController" />` classifies endpoints, then ordinary layer edges keep controllers from injecting repositories directly. | `ARCH001` |
-| [`ModelBindingNames`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Scenarios/Example.AspNetCore/Example.AspNetCore.ModelBindingNames/README.md) | `RequireDeclarationNameMatchesType` protects selected honest-type action parameters from misleading names. | `ARCH008` |
-| [`OperationContracts`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Scenarios/Example.AspNetCore/Example.AspNetCore.OperationContracts/README.md) | An explicit `<Operations>` rule requires selected controller actions to directly invoke one application owner with a selected request and response shape. | `ARCH023` |
-| [`ApiSurface`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Scenarios/Example.AspNetCore/Example.AspNetCore.ApiSurface/README.md) | `<ApiSurface>` prevents an endpoint from exposing `IQueryable<T>` even when ordinary dependency rules permit use of it. | `ARCH009` |
+| [`LayerBoundaries`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Scenarios/Example.AspNetCore/Example.AspNetCore.LayerBoundaries/README.md) | `<Class withAttribute="ApiController" />` classifies endpoints, then ordinary layer edges keep controllers from injecting repositories directly. | `ARCH_DEP_001` |
+| [`ModelBindingNames`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Scenarios/Example.AspNetCore/Example.AspNetCore.ModelBindingNames/README.md) | `RequireDeclarationNameMatchesType` protects selected honest-type action parameters from misleading names. | `ARCH_NAME_008` |
+| [`OperationContracts`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Scenarios/Example.AspNetCore/Example.AspNetCore.OperationContracts/README.md) | An explicit `<Operations>` rule requires selected controller actions to directly invoke one application owner with a selected request and response shape. | `ARCH_OPCT_002` |
+| [`ApiSurface`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Scenarios/Example.AspNetCore/Example.AspNetCore.ApiSurface/README.md) | `<ApiSurface>` prevents an endpoint from exposing `IQueryable<T>` even when ordinary dependency rules permit use of it. | `ARCH_API_001` |
 
 For example, a controller layer can be classified solely from its real attribute:
 

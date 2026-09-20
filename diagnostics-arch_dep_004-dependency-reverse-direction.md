@@ -1,16 +1,16 @@
 <!-- Generated from RonSijm.AnaalIJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
 
-### ARCH004 - Wrong-direction dependency
+### ARCH_DEP_004 - Wrong-direction dependency
 
 Reported when a type in layer A depends on a type in layer B and `<AllowedDependency from="B" to="A"/>` is configured - i.e. the dependency runs in the reverse direction of a configured edge. It gets its own ID because adding the reverse edge is such an inviting fix and so seldom the correct one.
 
 **Example output:**
 ```
-error ARCH004: 'IngredientPantry' (layer Pantry) may not depend on 'IChef'
+error ARCH_DEP_004: 'IngredientPantry' (layer Pantry) may not depend on 'IChef'
   (layer Chef): this is the reverse of the configured 'Chef -> Pantry' edge
 ```
 
-**Example project:** [`Example.Arch004.WrongDirection`](https://github.com/RonSijm/RonSijm.AnaalIJzer/tree/main/Examples/Diagnostics/Example.Arch004.WrongDirection)
+**Example project:** [`Example.Arch_DEP_004.WrongDirection`](https://github.com/RonSijm/RonSijm.AnaalIJzer/tree/main/Examples/Diagnostics/DEP/Example.Arch_DEP_004.WrongDirection)
 
 **Rule:** The allowed edge is `Chef -> Pantry`. Depending in the reverse direction is not allowed.
 
@@ -29,7 +29,7 @@ flowchart LR
 // Chef -> Pantry is allowed.
 public class PizzaChef(IIngredientPantry pantry) { }
 
-// ARCH004: Pantry -> Chef reverses the configured direction.
+// ARCH_DEP_004: Pantry -> Chef reverses the configured direction.
 // The pantry supplies the chef; it does not direct the chef.
 public class IngredientPantry(IChef chef) { }
 ```

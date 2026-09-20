@@ -1,8 +1,8 @@
 <!-- Generated from RonSijm.AnaalIJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
 
-## ARCH015 - Source-location violation
+## ARCH_SRC_007 - Source-location violation
 
-`ARCH015` means a type matched a layer, but one of its source declarations is not in an allowed owned location for that layer.
+`ARCH_SRC_007` means a type matched a layer, but one of its source declarations is not in an allowed owned location for that layer.
 
 Example message:
 
@@ -28,7 +28,7 @@ Typical fixes:
 
 The IDE can add an exact `<Source exactName="..."/>` matcher for the reported file path to the owning layer's `<SourceLocations>` block. For inline metadata config, the assembly attribute is rewritten in place.
 
-Important: folders do not classify layers by themselves. `ARCH015` only runs after the type has already been matched into a layer by the normal layer matchers. A folder tree is a claim about ownership; this rule is what checks whether the claim is still true.
+Important: folders do not classify layers by themselves. `ARCH_SRC_007` only runs after the type has already been matched into a layer by the normal layer matchers. A folder tree is a claim about ownership; this rule is what checks whether the claim is still true.
 
 See [`Example.SourceLocations`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Features/Example.SourceLocations/README.md) for a small build-verified sample.
 

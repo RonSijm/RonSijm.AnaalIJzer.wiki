@@ -1,12 +1,12 @@
 <!-- Generated from RonSijm.AnaalIJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
 
-### ARCH002 - Unrecognized dependency
+### ARCH_DEP_002 - Unrecognized dependency
 
 Reported when a layered type uses a dependency that does not belong to any configured layer and root-level or caller-layer `requireRecognizedDependencies` includes the current site.
 
 **Example output:**
 ```
-error ARCH002: 'ExperimentalChef' (layer Chef) depends on 'MysteryBox'
+error ARCH_DEP_002: 'ExperimentalChef' (layer Chef) depends on 'MysteryBox'
   which is not assigned to any architectural layer
 ```
 

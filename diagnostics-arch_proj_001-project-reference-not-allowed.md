@@ -1,8 +1,8 @@
 <!-- Generated from RonSijm.AnaalIJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
 
-## ARCH010: Project Reference Violation
+## ARCH_PROJ_001: Project Reference Violation
 
-`ARCH010` reports an illegal direct project reference.
+`ARCH_PROJ_001` reports an illegal direct project reference.
 
 This is a project-topology rule, not a type-usage rule.
 
@@ -39,15 +39,15 @@ When both project groups are already recognized, the config fixer layer can:
 - add an explicit same-group self-edge
 - remove the matching blocking `<BlockedProjectReference ... />`
 
-Because `ARCH010` is reported at compilation end, whether that action appears as a normal editor light bulb depends on the host. The edit logic itself is tested in `ProjectArchitectureCodeFixTests.cs`.
+Because `ARCH_PROJ_001` is reported at compilation end, whether that action appears as a normal editor light bulb depends on the host. The edit logic itself is tested in `ProjectArchitectureCodeFixTests.cs`.
 
 ### Not The Same As
 
-- `ARCH001`: illegal type dependency in code
-- `ARCH004`: wrong-direction type dependency in code
-- `ARCH005`: same-layer type dependency in code
+- `ARCH_DEP_001`: illegal type dependency in code
+- `ARCH_DEP_004`: wrong-direction type dependency in code
+- `ARCH_DEP_005`: same-layer type dependency in code
 
-`ARCH010` can fire even when no source file currently uses the referenced project. That is intentional: an unused reference is a standing invitation, and someone eventually accepts it.
+`ARCH_PROJ_001` can fire even when no source file currently uses the referenced project. That is intentional: an unused reference is a standing invitation, and someone eventually accepts it.
 
 ### Real-world uses
 

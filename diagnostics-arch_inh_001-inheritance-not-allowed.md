@@ -1,6 +1,6 @@
 <!-- Generated from RonSijm.AnaalIJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
 
-### ARCH019 - Inheritance policy violation
+### ARCH_INH_001 - Inheritance policy violation
 
 Reported when a source declaration belongs to a layer with an applicable `<InheritancePolicy>` and its declared base-type or interface contract does not pass that policy.
 
@@ -29,7 +29,7 @@ Typical fixes:
 - move the declaration out of the layer if it is not meant to follow that shared inheritance rule;
 - narrow or broaden the policy only when the declaration is intentionally outside the current contract.
 
-**Example project:** [`Example.Arch019.InheritancePolicy`](https://github.com/RonSijm/RonSijm.AnaalIJzer/tree/main/Examples/Diagnostics/Example.Arch019.InheritancePolicy)
+**Example project:** [`Example.Arch_INH_001.InheritancePolicy`](https://github.com/RonSijm/RonSijm.AnaalIJzer/tree/main/Examples/Diagnostics/INH/Example.Arch_INH_001.InheritancePolicy)
 
 #### Real-world uses
 

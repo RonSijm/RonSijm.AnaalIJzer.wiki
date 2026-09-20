@@ -1,8 +1,8 @@
 <!-- Generated from RonSijm.AnaalIJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
 
-### ARCH009 - API surface leakage
+### ARCH_API_001 - API surface leakage
 
-ARCH009 means an externally visible declaration exposes a type rejected by the owning layer's `<ApiSurface>` policy. It tracks the gap between what your code uses and what your callers can see; callers only ever notice the second one.
+ARCH_API_001 means an externally visible declaration exposes a type rejected by the owning layer's `<ApiSurface>` policy. It tracks the gap between what your code uses and what your callers can see; callers only ever notice the second one.
 
 ```text
 'CandyOrderingService' (layer Application) exposes 'LollyQueryable'
@@ -23,9 +23,9 @@ Common fixes are:
 
 The IDE can add a missing `<AllowedLayer>`, widen an existing `allowedSites` list, relax `blockedSites`, and when the denial comes from `requireRecognizedTypes="true"` it can disable that requirement for the policy.
 
-Adding an `<AllowedDependency>` is not an ARCH009 fix by itself. That edge permits internal use; it does not grant permission to publish the type as API.
+Adding an `<AllowedDependency>` is not an ARCH_API_001 fix by itself. That edge permits internal use; it does not grant permission to publish the type as API.
 
-**Example project:** [`Example.Arch009.ApiSurfaceLeakage`](https://github.com/RonSijm/RonSijm.AnaalIJzer/tree/main/Examples/Diagnostics/Example.Arch009.ApiSurfaceLeakage)
+**Example project:** [`Example.Arch_API_001.ApiSurfaceLeakage`](https://github.com/RonSijm/RonSijm.AnaalIJzer/tree/main/Examples/Diagnostics/API/Example.Arch_API_001.ApiSurfaceLeakage)
 
 #### Real-world uses
 

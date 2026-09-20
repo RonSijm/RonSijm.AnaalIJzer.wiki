@@ -1,6 +1,6 @@
 <!-- Generated from RonSijm.AnaalIJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
 
-### ARCH012 - Visibility policy violation
+### ARCH_VIS_001 - Visibility policy violation
 
 Reported when a source declaration belongs to a layer with an applicable `<VisibilityPolicy>` and its declared accessibility does not pass that policy. Accessibility is quick to widen under time pressure and slow to narrow again once callers have found it.
 
@@ -33,7 +33,7 @@ Typical fixes:
 
 For configuration-backed fixes, the IDE can add the reported accessibility to `allowedAccessibilities`, remove it from `blockedAccessibilities`, or remove a single-value blocking policy when that is the only thing it does.
 
-**Example project:** [`Example.Arch012.VisibilityPolicy`](https://github.com/RonSijm/RonSijm.AnaalIJzer/tree/main/Examples/Diagnostics/Example.Arch012.VisibilityPolicy)
+**Example project:** [`Example.Arch_VIS_001.VisibilityPolicy`](https://github.com/RonSijm/RonSijm.AnaalIJzer/tree/main/Examples/Diagnostics/VIS/Example.Arch_VIS_001.VisibilityPolicy)
 
 #### Real-world uses
 

@@ -1,6 +1,6 @@
 <!-- Generated from RonSijm.AnaalIJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
 
-### ARCH013 - Contract purity violation
+### ARCH_CONT_008 - Contract purity violation
 
 Reported when a source declaration belongs to a layer with an applicable `<ContractPolicy>` and its declaration shape does not pass that policy. A contract that has acquired setters, state, and a method body is an implementation wearing a contract's job title.
 
@@ -31,8 +31,8 @@ Typical fixes:
 
 **Focused example projects:**
 
-- [`Example.Arch013.ContractPurity`](https://github.com/RonSijm/RonSijm.AnaalIJzer/tree/main/Examples/Diagnostics/Example.Arch013.ContractPurity) - property setters are rejected by `allowedPropertyAccessors="Get"`.
-- [`Example.Arch013.ContractPurity.MethodBodyNotAllowed`](https://github.com/RonSijm/RonSijm.AnaalIJzer/tree/main/Examples/Diagnostics/Example.Arch013.ContractPurity.MethodBodyNotAllowed) - default interface method bodies are rejected by `allowMethodBodies="false"`.
+- [`Example.Arch_CONT_008.ContractPurity`](https://github.com/RonSijm/RonSijm.AnaalIJzer/tree/main/Examples/Diagnostics/CONT/Example.Arch_CONT_008.ContractPurity) - property setters are rejected by `allowedPropertyAccessors="Get"`.
+- [`Example.Arch_CONT_008.ContractPurity.MethodBodyNotAllowed`](https://github.com/RonSijm/RonSijm.AnaalIJzer/tree/main/Examples/Diagnostics/CONT/Example.Arch_CONT_008.ContractPurity.MethodBodyNotAllowed) - default interface method bodies are rejected by `allowMethodBodies="false"`.
 
 #### Real-world uses
 

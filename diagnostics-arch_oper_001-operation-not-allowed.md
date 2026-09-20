@@ -1,6 +1,6 @@
 <!-- Generated from RonSijm.AnaalIJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
 
-### ARCH021 - Forbidden operation policy violation
+### ARCH_OPER_001 - Forbidden operation policy violation
 
 Reported when code in a layer with an applicable `<ForbiddenOperations>` policy uses a selected resolved operation.
 
@@ -34,7 +34,7 @@ Typical fixes:
 
 There is no automatic code fix. AnaalIjzer can identify the selected forbidden operation, but the correct architectural replacement belongs to the application.
 
-**Focused examples:** [`Example.Arch021.ClockAccess`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Diagnostics/Example.Arch021.ClockAccess/README.md), [`Example.Arch021.BlockingTaskAccess`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Diagnostics/Example.Arch021.BlockingTaskAccess/README.md), [`Example.Arch021.ServiceLocation`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Diagnostics/Example.Arch021.ServiceLocation/README.md), and [`Example.Arch021.SelectedEnvironmentMember`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Diagnostics/Example.Arch021.SelectedEnvironmentMember/README.md).
+**Focused examples:** [`Example.Arch_OPER_001.ClockAccess`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Diagnostics/OPER/Example.Arch_OPER_001.ClockAccess/README.md), [`Example.Arch_OPER_001.BlockingTaskAccess`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Diagnostics/OPER/Example.Arch_OPER_001.BlockingTaskAccess/README.md), [`Example.Arch_OPER_001.ServiceLocation`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Diagnostics/OPER/Example.Arch_OPER_001.ServiceLocation/README.md), and [`Example.Arch_OPER_001.SelectedEnvironmentMember`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Diagnostics/OPER/Example.Arch_OPER_001.SelectedEnvironmentMember/README.md).
 
 #### Real-world uses
 

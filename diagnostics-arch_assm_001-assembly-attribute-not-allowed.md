@@ -1,8 +1,8 @@
 <!-- Generated from RonSijm.AnaalIJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
 
-## ARCH024 - Assembly attribute policy violation
+## ARCH_ASSM_001 - Assembly attribute policy violation
 
-`ARCH024` means an attribute emitted on the current assembly matches a root-level `<AssemblyAttributePolicy>` rule that does not permit it.
+`ARCH_ASSM_001` means an attribute emitted on the current assembly matches a root-level `<AssemblyAttributePolicy>` rule that does not permit it.
 
 The policy examines final semantic assembly metadata. It therefore catches both a C# declaration such as `[assembly: InternalsVisibleTo("OtherAssembly")]` and an SDK item such as `<InternalsVisibleTo Include="OtherAssembly" />` that produces the same attribute during compilation.
 
@@ -19,6 +19,6 @@ There is deliberately no automatic code fix. The analyzer can identify the rejec
 
 **Examples:**
 
-- [`Example.Arch024.AssemblyAttributePolicy.Code`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Diagnostics/Example.Arch024.AssemblyAttributePolicy.Code/README.md)
-- [`Example.Arch024.AssemblyAttributePolicy.Project`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Diagnostics/Example.Arch024.AssemblyAttributePolicy.Project/README.md)
+- [`Example.Arch_ASSM_001.AssemblyAttributePolicy.Code`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Diagnostics/ASSM/Example.Arch_ASSM_001.AssemblyAttributePolicy.Code/README.md)
+- [`Example.Arch_ASSM_001.AssemblyAttributePolicy.Project`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Diagnostics/ASSM/Example.Arch_ASSM_001.AssemblyAttributePolicy.Project/README.md)
 

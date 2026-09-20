@@ -1,6 +1,6 @@
 <!-- Generated from RonSijm.AnaalIJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
 
-### ARCH005 - Same-layer dependency
+### ARCH_DEP_005 - Same-layer dependency
 
 Reported when two types in the same layer depend on each other and no self-edge has been configured for that layer. By default peers within a layer are not allowed to take a hard dependency on each other; this is the safest default because intra-layer fan-out tends to grow unnoticed into a web that no one designed and everyone maintains.
 
@@ -10,7 +10,7 @@ To opt a single layer in to same-layer dependencies, declare an explicit self-ed
 <AllowedDependency from="Chef" to="Chef" />
 ```
 
-With that edge in place, `PizzaChef` may depend on `ISauceChef` (both in `Chef`) without ARCH005 firing. Other layers without a self-edge keep the default prohibition.
+With that edge in place, `PizzaChef` may depend on `ISauceChef` (both in `Chef`) without ARCH_DEP_005 firing. Other layers without a self-edge keep the default prohibition.
 
 Self-edges can also be limited to particular [dependency sites](#site-filters). This is useful, but it is not the only way to model an interface and its implementation.
 
@@ -34,11 +34,11 @@ The interface and implementation may live in the same project, namespace, or eve
 // Allowed: interface implementation is an InterfaceImplementation-site dependency.
 public class ExampleRepository : IExampleRepository { }
 
-// ARCH005: Constructor is not allowed by the InterfaceImplementation-only self-edge.
+// ARCH_DEP_005: Constructor is not allowed by the InterfaceImplementation-only self-edge.
 public class ReportingRepository(IExampleRepository repository) { }
 ```
 
-`ExampleRepository : IExampleRepository` is allowed, while constructor, field, property, and method dependencies between repository peers still report ARCH005. This deliberately permits inheritance within `DataAbstraction`; it does not mean interfaces and implementations must share a layer.
+`ExampleRepository : IExampleRepository` is allowed, while constructor, field, property, and method dependencies between repository peers still report ARCH_DEP_005. This deliberately permits inheritance within `DataAbstraction`; it does not mean interfaces and implementations must share a layer.
 
 **Alternative: colocated interfaces and implementations have different architectural roles**
 
@@ -78,7 +78,7 @@ Use an assembly matcher when the project boundary itself carries architectural m
                    allowedSites="InterfaceImplementation" />
 ```
 
-An implementation may now implement a contract from `MyCompany.Data.Abstractions`. A locally declared `IExampleRepository` does not match `DataContracts`; it falls into `DataImplementation` through the class matcher and still produces ARCH005 because no self-edge exists. This enforces the separate-project convention without making it a built-in analyzer opinion.
+An implementation may now implement a contract from `MyCompany.Data.Abstractions`. A locally declared `IExampleRepository` does not match `DataContracts`; it falls into `DataImplementation` through the class matcher and still produces ARCH_DEP_005 because no self-edge exists. This enforces the separate-project convention without making it a built-in analyzer opinion.
 
 Add other sites to `allowedSites`, or omit the site filter, when the implementation project is also intentionally allowed to consume contract types through constructors, methods, or properties. See [Site filters](#site-filters) and [Assembly matchers](#matcher-types) for the complete options.
 
@@ -86,11 +86,11 @@ None of these structures is built into the analyzer. `InterfaceImplementation` w
 
 **Example output:**
 ```
-error ARCH005: 'PizzaChef' (layer Chef) may not depend on 'ISauceChef'
+error ARCH_DEP_005: 'PizzaChef' (layer Chef) may not depend on 'ISauceChef'
   (layer Chef): types in the same layer ('Chef') may not depend on each other
 ```
 
-**Example projects:** [`Example.Arch005.SameLayer`](https://github.com/RonSijm/RonSijm.AnaalIJzer/tree/main/Examples/Diagnostics/Example.Arch005.SameLayer), [`Example.SameLayerInheritance`](https://github.com/RonSijm/RonSijm.AnaalIJzer/tree/main/Examples/Features/Example.SameLayerInheritance), [`Example.CombinedMatchers`](https://github.com/RonSijm/RonSijm.AnaalIJzer/tree/main/Examples/Features/Example.CombinedMatchers)
+**Example projects:** [`Example.Arch_DEP_005.SameLayer`](https://github.com/RonSijm/RonSijm.AnaalIJzer/tree/main/Examples/Diagnostics/DEP/Example.Arch_DEP_005.SameLayer), [`Example.SameLayerInheritance`](https://github.com/RonSijm/RonSijm.AnaalIJzer/tree/main/Examples/Features/Example.SameLayerInheritance), [`Example.CombinedMatchers`](https://github.com/RonSijm/RonSijm.AnaalIJzer/tree/main/Examples/Features/Example.CombinedMatchers)
 
 **Rule:** By default, types within the same layer may not depend on each other. A layer can opt in to same-layer dependencies by declaring an explicit self-edge: `<AllowedDependency from="X" to="X"/>`.
 
@@ -110,7 +110,7 @@ flowchart LR
 // Chef -> Pantry is allowed.
 public class DessertChef(IIngredientPantry pantry) { }
 
-// ARCH005: PizzaChef and ISauceChef are both in the Chef layer.
+// ARCH_DEP_005: PizzaChef and ISauceChef are both in the Chef layer.
 // Chefs may share a pantry, but should not command each other directly.
 public class PizzaChef(ISauceChef sauceChef) { }
 ```

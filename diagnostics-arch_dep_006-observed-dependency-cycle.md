@@ -1,8 +1,8 @@
 <!-- Generated from RonSijm.AnaalIJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
 
-## ARCH018 - Observed architectural dependency cycle
+## ARCH_DEP_006 - Observed architectural dependency cycle
 
-`ARCH018` reports when the dependencies that currently exist in source code form a cycle between configured layers.
+`ARCH_DEP_006` reports when the dependencies that currently exist in source code form a cycle between configured layers.
 
 Example message:
 
@@ -10,10 +10,10 @@ Example message:
 Observed architectural dependency cycle: Ordering -> Notifications -> Ordering
 ```
 
-This is intentionally different from `ARCH007`:
+This is intentionally different from `ARCH_CONF_006`:
 
-- `ARCH007` says the configuration permits a cycle;
-- `ARCH018` says the code is currently using a cycle.
+- `ARCH_CONF_006` says the configuration permits a cycle;
+- `ARCH_DEP_006` says the code is currently using a cycle.
 
 Typical causes:
 
@@ -25,12 +25,12 @@ Nobody sets out to design a cycle. A cycle is what is left over after several in
 
 Important behavior:
 
-- `ARCH018` only appears when `enforceObservedAcyclic="true"` is enabled;
+- `ARCH_DEP_006` only appears when `enforceObservedAcyclic="true"` is enabled;
 - the cycle is built from observed source dependency sites, not from hypothetical allowed edges;
-- direct diagnostics such as `ARCH001` and `ARCH004` still report separately;
+- direct diagnostics such as `ARCH_DEP_001` and `ARCH_DEP_004` still report separately;
 - `arse inspect --solution` can find cross-project observed cycles that one project build cannot see by itself.
 
-See [`Example.Arch018.ObservedCycle`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Diagnostics/Example.Arch018.ObservedCycle/README.md).
+See [`Example.Arch_DEP_006.ObservedCycle`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Diagnostics/DEP/Example.Arch_DEP_006.ObservedCycle/README.md).
 
 ### Real-world uses
 

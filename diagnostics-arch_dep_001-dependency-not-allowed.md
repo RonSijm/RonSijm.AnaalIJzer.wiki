@@ -1,24 +1,24 @@
 <!-- Generated from RonSijm.AnaalIJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
 
-### ARCH001 - Illegal layer dependency
+### ARCH_DEP_001 - Illegal layer dependency
 
 Reported when a type in layer A depends on a type in layer B, no `<AllowedDependency from="A" to="B"/>` permits the current dependency site, and the violation is neither a wrong-direction nor a same-layer case (those have their own IDs).
 
 **Example output:**
 ```
-error ARCH001: 'ImpatientCustomer' (layer Customer) may not depend on 'IChef'
+error ARCH_DEP_001: 'ImpatientCustomer' (layer Customer) may not depend on 'IChef'
   (layer Chef): no <AllowedDependency from="Customer" to="Chef"/> is configured
 ```
 
 If an edge exists but a site filter excludes the current site, the diagnostic names that instead - the most common surprise on this rule, because the dependency itself is permitted, just not in that shape:
 
 ```text
-error ARCH001: 'AllowedLocalSiteExample' (layer Caller) may not depend on 'AllowedLocalType'
+error ARCH_DEP_001: 'AllowedLocalSiteExample' (layer Caller) may not depend on 'AllowedLocalType'
   (layer AllowedLocalDependency): <AllowedDependency from="Caller" to="AllowedLocalDependency"/> is configured,
   but allowedSites does not include Constructor
 ```
 
-**Example project:** [`Example.Arch001.SkipsLayer`](https://github.com/RonSijm/RonSijm.AnaalIJzer/tree/main/Examples/Diagnostics/Example.Arch001.SkipsLayer)
+**Example project:** [`Example.Arch_DEP_001.SkipsLayer`](https://github.com/RonSijm/RonSijm.AnaalIJzer/tree/main/Examples/Diagnostics/DEP/Example.Arch_DEP_001.SkipsLayer)
 
 **Rule:** `Customer -> Waiter -> Chef` is allowed; direct `Customer -> Chef` is not.
 
@@ -38,12 +38,12 @@ flowchart LR
 // Customer -> Waiter is allowed.
 public class HungryCustomer(IWaiter waiter) { }
 
-// ARCH001: Customer -> Chef has no AllowedDependency edge.
+// ARCH_DEP_001: Customer -> Chef has no AllowedDependency edge.
 // A customer should ask a waiter rather than direct the chef.
 public class ImpatientCustomer(IChef chef) { }
 ```
 
-**Example project:** [`Example.Arch001.NoEdge`](https://github.com/RonSijm/RonSijm.AnaalIJzer/tree/main/Examples/Diagnostics/Example.Arch001.NoEdge)
+**Example project:** [`Example.Arch_DEP_001.NoEdge`](https://github.com/RonSijm/RonSijm.AnaalIJzer/tree/main/Examples/Diagnostics/DEP/Example.Arch_DEP_001.NoEdge)
 
 **Rule:** `Customer -> Waiter -> Chef` is allowed, but no edge permits `Waiter -> Pantry`.
 

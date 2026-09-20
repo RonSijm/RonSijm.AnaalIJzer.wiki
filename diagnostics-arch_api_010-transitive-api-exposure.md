@@ -1,8 +1,8 @@
 <!-- Generated from RonSijm.AnaalIJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
 
-## ARCH014 - Forbidden transitive exposure
+## ARCH_API_010 - Forbidden transitive exposure
 
-ARCH014 reports when an externally visible declaration exposes an allowed root type whose public object graph reaches a type rejected by the owning layer's `<ApiSurface>` policy.
+ARCH_API_010 reports when an externally visible declaration exposes an allowed root type whose public object graph reaches a type rejected by the owning layer's `<ApiSurface>` policy.
 
 ```csharp
 public class CandyReceipt
@@ -10,7 +10,7 @@ public class CandyReceipt
     public LollyQueryable RawQuery { get; init; } = new();
 }
 
-// ARCH014: CandyOrderingService.OrderRawLolly
+// ARCH_API_010: CandyOrderingService.OrderRawLolly
 //          -> CandyReceipt.RawQuery
 //          -> LollyQueryable
 public CandyReceipt OrderRawLolly()
@@ -30,9 +30,9 @@ Diagnostic properties include:
 - the nested member's canonical `Site`;
 - the exact policy reason and configuration origin.
 
-A direct forbidden type reports ARCH009 instead. The two diagnostics are deliberately not duplicated; one complaint per leak is sufficient.
+A direct forbidden type reports ARCH_API_001 instead. The two diagnostics are deliberately not duplicated; one complaint per leak is sufficient.
 
-**Example project:** [`Example.Arch014.TransitiveExposure`](https://github.com/RonSijm/RonSijm.AnaalIJzer/tree/main/Examples/Diagnostics/Example.Arch014.TransitiveExposure)
+**Example project:** [`Example.Arch_API_010.TransitiveExposure`](https://github.com/RonSijm/RonSijm.AnaalIJzer/tree/main/Examples/Diagnostics/API/Example.Arch_API_010.TransitiveExposure)
 
 ### Real-world uses
 

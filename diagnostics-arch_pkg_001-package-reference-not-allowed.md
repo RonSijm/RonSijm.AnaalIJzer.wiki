@@ -1,8 +1,8 @@
 <!-- Generated from RonSijm.AnaalIJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
 
-## ARCH011: Package Reference Violation
+## ARCH_PKG_001: Package Reference Violation
 
-`ARCH011` reports an illegal NuGet package reference under `ProjectArchitecture`.
+`ARCH_PKG_001` reports an illegal NuGet package reference under `ProjectArchitecture`.
 
 This is a project-topology and dependency-policy rule, not a type-usage rule.
 
@@ -37,13 +37,13 @@ For the deterministic allow-list case, the config fixer layer can append an exac
 
 That fix is only offered when the current violation is specifically an allowed-list miss. If a forbidden matcher rejected the package, the fixer does not guess by weakening that rule - somebody wrote it deliberately, and undoing it should take at least as much thought.
 
-Because `ARCH011` is reported at compilation end, host UX depends on how the IDE surfaces `Location.None` diagnostics. The edit logic itself is covered by `PackagePolicyCodeFixTests.cs`.
+Because `ARCH_PKG_001` is reported at compilation end, host UX depends on how the IDE surfaces `Location.None` diagnostics. The edit logic itself is covered by `PackagePolicyCodeFixTests.cs`.
 
 ### Not The Same As
 
-- `ARCH003`: forbidden type usage in C# code
-- `ARCH010`: illegal direct project reference
-- `ARCH001`: illegal type dependency between layers
+- `ARCH_TYPE_001`: forbidden type usage in C# code
+- `ARCH_PROJ_001`: illegal direct project reference
+- `ARCH_DEP_001`: illegal type dependency between layers
 
 ### Real-world uses
 

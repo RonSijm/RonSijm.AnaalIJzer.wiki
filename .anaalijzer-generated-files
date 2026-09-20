@@ -71,7 +71,6 @@ diagnostics-arch_ret_001-return-not-allowed.md
 diagnostics-arch_src_007-source-placement.md
 diagnostics-arch_type_001-type-not-allowed.md
 diagnostics-arch_vis_001-visibility-not-allowed.md
-diagnostics-diagnostic-id-migration.md
 diagnostics-diagnostic-properties.md
 diagnostics-enforce-acyclic.md
 diagnostics-index.md

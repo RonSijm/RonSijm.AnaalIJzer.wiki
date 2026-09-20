@@ -19,6 +19,14 @@ anaaltomy --help
 
 The global command is `anaaltomy`.
 
+To build the tool and its NuGet package locally from this repository, run:
+
+```cmd
+build\Scripts\Anaaltomy\build-anaaltomy.bat
+```
+
+The compiled tool is written to `build\Artifacts\Anaaltomy`. The global-tool packages are written to `build\Artifacts\Anaaltomy\Packages`, ready for local installation or manual upload to NuGet.org.
+
 ## Scan The Current Tree
 
 Choose exactly one input shape and an explicit SQLite database path. A sensible database location is under `build\Artifacts`, rather than beside source files.

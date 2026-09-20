@@ -48,7 +48,6 @@
 - [documentation-attributes](configuration-documentation-attributes)
 - [description-attributes](configuration-description-attributes)
 - [index](diagnostics-index)
-- [diagnostic-id-migration](diagnostics-diagnostic-id-migration)
 - [layering-ids](diagnostics-layering-ids)
 - [arch_dep_001-dependency-not-allowed](diagnostics-arch_dep_001-dependency-not-allowed)
 - [arch_dep_002-dependency-classification-missing](diagnostics-arch_dep_002-dependency-classification-missing)

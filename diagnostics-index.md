@@ -38,7 +38,5 @@ The analyzer ships with twenty-nine compiler diagnostic IDs. IDs follow `ARCH_<C
 
 The example projects referenced inline below are self-contained and deliberately broken so Visual Studio, Rider and `dotnet build` show the corresponding `ARCH_<CONCERN>_<REASON>` error. They fail on purpose; the repository is not having a bad day.
 
-Projects upgrading from the old chronological diagnostic IDs should use the [diagnostic ID migration guide](diagnostics-diagnostic-id-migration). It contains the complete mapping and an Arse command that locates old suppressions and filters.
-
 ![Examples in Visual Studio](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Assets/Examples-VS-Result.png)
 

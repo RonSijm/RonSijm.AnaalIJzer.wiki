@@ -29,7 +29,6 @@ arse merge-config  --config Shared.anl --config Project.anl --output Architectur
 arse split-config  --config Architecture.anl --output ArchitectureRules --force
 arse format-config --config Architecture.anl
 arse explain-config --config Architecture.anl --output docs\architecture-explanation.md --force
-arse migrate-diagnostic-ids --solution src\MyApp.slnx --output docs\diagnostic-id-migration.md --force
 ```
 
 `generate-config` inspects source-defined types and the dependency sites already present in the project. It infers layers from the first namespace segment below the project's common namespace, falling back to familiar type suffixes such as `Controller`, `Service`, `Repository`, `Handler` and `Projection`. The command writes both `Architecture.anl` and a local `AnaalIJzer.xsd`, then runs the analyzer against the generated XML before accepting the result - a generator that emits configuration its own analyzer rejects would not be much of a favour.
@@ -131,8 +130,6 @@ The manifest includes every generated file, so it remains a complete replacement
 `format-config` normalizes the XML formatting of an `.anl` file. Without `--output`, it formats the input file in place. Use `--output` when you want to preview the normalized version beside the original.
 
 `explain-config` writes a compact Markdown walkthrough of a settings file in XML order: root settings, includes, layers, matchers, dependency rules, type policies and name rules. It is intentionally shorter than generated architecture documentation and useful during review when you want to understand what a ruleset says before loading a project.
-
-`migrate-diagnostic-ids` scans a project or solution tree for the pre-0.4 chronological IDs used in pragmas, `.editorconfig`, `NoWarn`, rulesets, CI filters and other text files. It writes a read-only report with file and line locations. Direct mappings have one replacement; the old behavioral-operation and operation-contract umbrella IDs list their possible replacements and require review. The command never modifies the scanned files.
 
 `fixes` lists configuration-backed proposals from the same Roslyn fixer catalog used by the IDE. One diagnostic may offer several proposals, for example adding a missing `AllowedDependency`, widening `allowedSites`, or relaxing `blockedSites`. Arse shows the proposals with stable ids, a risk label, the target file, and a preview diff so you can review them before applying anything.
 

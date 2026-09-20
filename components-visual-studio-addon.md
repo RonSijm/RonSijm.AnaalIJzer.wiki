@@ -25,21 +25,6 @@ The script writes `RonSijm.AnaalIJzer.VisualStudio.vsix` to `build\Artifacts\Vis
 
 The GitHub `build-vsix.yml` workflow builds and uploads the VSIX artifact on Windows. On pushes to `main`, it also submits the VSIX to Visual Studio Marketplace when the repository secret `VS_MARKETPLACE_TOKEN` is configured. Marketplace metadata lives in `src\Extensions\RonSijm.AnaalIJzer.VisualStudio\marketplace-publish.json`.
 
-### .NET 10 modern-host proof
-
-The established companion above remains the full-featured extension. It is a classic in-process VSSDK extension and therefore targets `net472`; its MEF editor adornments and Nodify graph editor cannot be moved to a .NET 10 process by changing a target framework.
-
-`RonSijm.AnaalIJzer.VisualStudio.Modern` is a separate VS 2026-only proof built with the out-of-process `VisualStudio.Extensibility` SDK and `net10.0-windows10.0.22621.0`. It has a unique VSIX identity, so it can be installed beside the established companion without affecting it. Build it with:
-
-```cmd
-build\Scripts\Addon\build-vs-extension-modern.cmd
-```
-
-The script writes `RonSijm.AnaalIJzer.VisualStudio.Modern.vsix` to `build\Artifacts\VisualStudioModern`. Its `Extensions > AnaalIJzer Modern Companion` command opens a themed Remote UI tool window. The command resolves the active project, finds the nearest file-based `Architecture.anl`, expands its `<Include>` files using the shared graph model, and displays the resulting layers and dependency rules. If no file-based config exists or it is invalid, the window explains that state without failing the extension host. The modern SDK is still preview technology, so the build workflow publishes this package as a separate CI artifact only; it does not replace or Marketplace-publish the established companion.
-
-This is deliberately a read-only first migration slice. Inline `AssemblyMetadata("AnaalIJzerSettings", ...)`, MEF editor adornments, and Nodify graph editing remain in the established classic companion until the modern Visual Studio SDK exposes an equivalent, production-ready editor surface. The new loader is covered by `RonSijm.AnaalIJzer.VisualStudio.Modern.Tests`, including parent-config discovery, includes, missing settings, and malformed settings.
-
-
 The established classic companion reads the same `Architecture.anl` or `AssemblyMetadata("AnaalIJzerSettings", ...)` configuration as the analyzer through Visual Studio's Roslyn workspace. If no AnaalIJzer config exists, it renders nothing - an empty editor means "nothing is configured", not "everything is in order". If the config is invalid, the classic companion stays quiet and leaves the existing `ARCH_CONF_003` analyzer diagnostic as the source of truth.
 
 ### Layer information on declarations

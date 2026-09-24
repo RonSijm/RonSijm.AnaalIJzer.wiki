@@ -32,7 +32,7 @@ Typical fixes:
 - move service resolution to the composition root rather than locating a dependency in application code;
 - narrow the policy only when that exact operation is intentionally allowed in the owning layer.
 
-There is no automatic code fix. AnaalIjzer can identify the selected forbidden operation, but the correct architectural replacement belongs to the application.
+There is no automatic code fix. AnaalIJzer can identify the selected forbidden operation, but the correct architectural replacement belongs to the application.
 
 **Focused examples:** [`Example.Arch_OPER_001.ClockAccess`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Diagnostics/OPER/Example.Arch_OPER_001.ClockAccess/README.md), [`Example.Arch_OPER_001.BlockingTaskAccess`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Diagnostics/OPER/Example.Arch_OPER_001.BlockingTaskAccess/README.md), [`Example.Arch_OPER_001.ServiceLocation`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Diagnostics/OPER/Example.Arch_OPER_001.ServiceLocation/README.md), and [`Example.Arch_OPER_001.SelectedEnvironmentMember`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Diagnostics/OPER/Example.Arch_OPER_001.SelectedEnvironmentMember/README.md).
 

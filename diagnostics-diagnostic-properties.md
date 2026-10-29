@@ -1,4 +1,4 @@
-<!-- Generated from RonSijm.AnaalIJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
+<!-- Generated from RonSijm.IJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
 
 ### Diagnostic properties
 
@@ -8,6 +8,8 @@ The policy families add their own properties:
 
 - `ARCH_VIS_001`
   - `DeclarationTarget`, `DeclaredAccessibility`, and `DeclaredSymbolName`;
+- `ARCH_VIS_007`
+  - `CallerTypeName`, `CallerLayerName`, `DependencyTypeName`, `DependencyLayerName`, `Site`, `ArchitecturalInternalScope`, `ArchitecturalInternalAttribute`, and `ViolationReason`;
 - `ARCH_INH_001`
   - `DeclaredSymbolName` and `InheritanceViolationKind`;
 - `ARCH_RET_001`

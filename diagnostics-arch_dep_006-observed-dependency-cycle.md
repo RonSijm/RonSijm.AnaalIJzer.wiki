@@ -1,4 +1,4 @@
-<!-- Generated from RonSijm.AnaalIJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
+<!-- Generated from RonSijm.IJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
 
 ## ARCH_DEP_006 - Observed architectural dependency cycle
 
@@ -28,7 +28,7 @@ Important behavior:
 - `ARCH_DEP_006` only appears when `enforceObservedAcyclic="true"` is enabled;
 - the cycle is built from observed source dependency sites, not from hypothetical allowed edges;
 - direct diagnostics such as `ARCH_DEP_001` and `ARCH_DEP_004` still report separately;
-- `arse inspect --solution` can find cross-project observed cycles that one project build cannot see by itself.
+- `ijzer inspect --solution` can find cross-project observed cycles that one project build cannot see by itself.
 
 See [`Example.Arch_DEP_006.ObservedCycle`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Diagnostics/DEP/Example.Arch_DEP_006.ObservedCycle/README.md).
 

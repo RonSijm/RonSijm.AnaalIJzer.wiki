@@ -1,4 +1,4 @@
-<!-- Generated from RonSijm.AnaalIJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
+<!-- Generated from RonSijm.IJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
 
 ## Source locations
 
@@ -53,7 +53,7 @@ Attributes on one `<Source>` are combined with AND semantics. Separate `<Source>
 
 Default: `Project`.
 
-`Configuration` is only valid for file-based settings. Inline `AssemblyMetadata("AnaalIJzerSettings", ...)` has no physical settings directory, so that combination reports `ARCH_CONF_003`.
+`Configuration` is only valid for file-based settings. Inline `AssemblyMetadata("IJzerSettings", ...)` has no physical settings directory, so that combination reports `ARCH_CONF_003`.
 
 ### Partial types
 

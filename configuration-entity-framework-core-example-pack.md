@@ -1,8 +1,8 @@
-<!-- Generated from RonSijm.AnaalIJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
+<!-- Generated from RonSijm.IJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
 
 ## Entity Framework Core example pack
 
-AnaalIJzer does not need an Entity Framework Core dependency to enforce useful persistence boundaries. Roslyn resolves the EF Core symbols in the application project; ordinary matchers and policies then select facts such as `DbContext`, `IQueryable<T>`, `IEntityTypeConfiguration<T>`, `Migration`, and `[Index]`.
+IJzer does not need an Entity Framework Core dependency to enforce useful persistence boundaries. Roslyn resolves the EF Core symbols in the application project; ordinary matchers and policies then select facts such as `DbContext`, `IQueryable<T>`, `IEntityTypeConfiguration<T>`, `Migration`, and `[Index]`.
 
 The runnable [`Example.EntityFrameworkCore`](https://github.com/RonSijm/RonSijm.AnaalIJzer/blob/main/Examples/Scenarios/Example.EntityFrameworkCore/README.md) pack uses real `Microsoft.EntityFrameworkCore` packages to demonstrate six framework-neutral configurations:
 

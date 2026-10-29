@@ -1,4 +1,4 @@
-<!-- Generated from RonSijm.AnaalIJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
+<!-- Generated from RonSijm.IJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
 
 # Documentation
 
@@ -8,11 +8,12 @@
 - [visual-studio-addon](components-visual-studio-addon)
 - [ide-code-fixes](configuration-ide-code-fixes)
 - [config-fixers](configuration-config-fixers)
-- [arse](tools-arse)
-- [Anaaltomy Statistics](tools-anaaltomy)
+- [forge](tools-forge)
+- [IJzer Gauge Statistics](tools-gauge)
 - [wpf-graph-editor](components-wpf-graph-editor)
 - [mental-model](configuration-mental-model)
 - [index](configuration-index)
+- [infrastructure-as-code](configuration-infrastructure-as-code)
 - [include](configuration-include)
 - [layers](configuration-layers)
 - [layer-membership-and-layout](configuration-layer-membership-and-layout)
@@ -24,6 +25,7 @@
 - [exception-policy](configuration-exception-policy)
 - [name-rules](configuration-name-rules)
 - [visibility-policies](configuration-visibility-policies)
+- [architectural-internal-annotations](configuration-architectural-internal-annotations)
 - [inheritance-policies](configuration-inheritance-policies)
 - [contract-policies](configuration-contract-policies)
 - [return-value-policies](configuration-return-value-policies)
@@ -62,6 +64,7 @@
 - [arch_proj_001-project-reference-not-allowed](diagnostics-arch_proj_001-project-reference-not-allowed)
 - [arch_pkg_001-package-reference-not-allowed](diagnostics-arch_pkg_001-package-reference-not-allowed)
 - [arch_vis_001-visibility-not-allowed](diagnostics-arch_vis_001-visibility-not-allowed)
+- [arch_vis_007-architectural-internal-boundary](diagnostics-arch_vis_007-architectural-internal-boundary)
 - [arch_cont_008-contract-shape-mismatch](diagnostics-arch_cont_008-contract-shape-mismatch)
 - [arch_api_010-transitive-api-exposure](diagnostics-arch_api_010-transitive-api-exposure)
 - [arch_src_007-source-placement](diagnostics-arch_src_007-source-placement)
@@ -88,5 +91,5 @@
 - [no-config-source](no-config-source)
 - [getting-started-help](getting-started-help)
 - [design-generated-files](design-generated-files)
-- [Anaaltomy Azure DevOps Extension Notes](tools-anaaltomy-azure-devops-extension)
+- [IJzer Gauge Azure DevOps Extension Notes](tools-gauge-azure-devops-extension)
 - [Visual Studio Companion Manual Acceptance](visual-studio-companion-manual-acceptance)

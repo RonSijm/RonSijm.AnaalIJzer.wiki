@@ -1,4 +1,4 @@
-<!-- Generated from RonSijm.AnaalIJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
+<!-- Generated from RonSijm.IJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
 
 ### Visibility policies
 
@@ -84,9 +84,10 @@ The child policy cannot override a parent failure. The first failing policy is r
 - Visibility policies check a declaration's own accessibility. A public nested class inside an internal parent is still declared `Public`.
 - Whether a declaration is effectively visible outside all its containing types is exposed to documentation and editor tooling for context, but it does not change `ARCH_VIS_001`.
 - Whether a public signature exposes a forbidden layer is a separate API-surface concern (`ARCH_API_001`).
+- Whether a CLR-public declaration should remain internal to a class, assembly, or layer is handled by [architectural-internal annotations](configuration-architectural-internal-annotations) (`ARCH_VIS_007`).
 - Whether an interface or contract contains an allowed kind of member is a separate contract-purity concern (`ARCH_CONT_008`).
 
-Arse includes visibility findings in `inspect`, `report`, generated documentation, and code evidence. The standalone WPF editor and Visual Studio graph inspector provide checkable target/accessibility controls and autosave the same `.anl` or inline metadata source.
+IJzer Forge includes visibility findings in `inspect`, `report`, generated documentation, and code evidence. The standalone WPF editor and Visual Studio graph inspector provide checkable target/accessibility controls and autosave the same `.anl` or inline metadata source.
 
 **Example project:** [`Example.Arch_VIS_001.VisibilityPolicy`](https://github.com/RonSijm/RonSijm.AnaalIJzer/tree/main/Examples/Diagnostics/VIS/Example.Arch_VIS_001.VisibilityPolicy)
 

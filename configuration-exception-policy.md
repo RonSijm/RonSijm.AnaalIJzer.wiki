@@ -1,4 +1,4 @@
-<!-- Generated from RonSijm.AnaalIJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
+<!-- Generated from RonSijm.IJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
 
 ## ExceptionPolicy
 
@@ -47,7 +47,7 @@ Behavior:
 - Invalid `expiresOn` reports `ARCH_EXC_009`.
 - Expired exceptions report `ARCH_EXC_009` and fail closed.
 - Expiring-soon exceptions report `ARCH_EXC_009` but remain active.
-- Stale exceptions are reported by Arse health inspection, not by normal project compilation.
+- Stale exceptions are reported by IJzer Forge health inspection, not by normal project compilation.
 
 See also:
 

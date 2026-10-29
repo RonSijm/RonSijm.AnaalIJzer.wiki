@@ -1,4 +1,4 @@
-<!-- Generated from RonSijm.AnaalIJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
+<!-- Generated from RonSijm.IJzer repository docs. Do not edit in the wiki; edit docs/ and let the publish-wiki workflow sync it. -->
 
 # Documentation
 
@@ -19,8 +19,8 @@ This folder intentionally contains current product and tooling documentation onl
 - [Configuration mental model](configuration-mental-model)
 - [Configuration reference](configuration-index)
 - [Diagnostics](diagnostics-index)
-- [Arse TUI](tools-arse)
-- [Anaaltomy statistics](tools-anaaltomy)
+- [IJzer Forge TUI](tools-forge)
+- [IJzer Gauge statistics](tools-gauge)
 - [WPF graph editor component](components-wpf-graph-editor)
 - [Visual Studio companion extension](components-visual-studio-addon)
 - [Violation report](violation-report)
